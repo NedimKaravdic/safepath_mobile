@@ -121,7 +121,7 @@ Position? last = locationService.lastPosition;
 
 ## Google Geocoding API
 
-**API Key**: `AIzaSyCeRvkRg8pVq3NJnpMnQuFgaG7jyLZAPCA`
+**API Key**: `*******`
 
 Used to convert GPS coordinates to human-readable addresses:
 
